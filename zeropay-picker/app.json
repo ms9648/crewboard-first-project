@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "ZeroPay Picker",
+    "slug": "zeropay-picker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zeropay.picker",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "현재 위치 주변의 제로페이 가맹점을 찾기 위해 위치 정보가 필요합니다.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "현재 위치 주변의 제로페이 가맹점을 찾기 위해 위치 정보가 필요합니다."
+      }
+    },
+    "android": {
+      "package": "com.zeropay.picker",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "현재 위치 주변의 제로페이 가맹점을 찾기 위해 위치 정보가 필요합니다."
+        }
+      ]
+    ]
+  }
+}
