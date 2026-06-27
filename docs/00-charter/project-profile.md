@@ -3,7 +3,7 @@
 > 승인: ms9648 / 2026-06-27 / 변경은 변경 요청 이슈로만.
 
 ## 1. 기술 스택
-- Frontend: React Native + Expo SDK 53 (Managed Workflow) / JavaScript
+- Frontend: React Native + Expo SDK 56 (Managed Workflow) / JavaScript
 - Backend: 없음 (클라이언트 전용 — 서버 구성 금지)
 - External API: 공공데이터 포털 제로페이 가맹점 API (직접 호출)
 - 상태관리: Zustand
@@ -47,7 +47,7 @@
 
 ## 8. 활성 스택 스킬
 - `skills/stack-react-native-expo` — 목차:
-  - Expo SDK 53 Managed Workflow 제약·주의사항
+  - Expo SDK 56 Managed Workflow 제약·주의사항
   - 빌드/테스트/린트 명령 (4절과 동일)
   - 파일 구조 및 Zustand 상태관리 패턴
   - react-native-maps 사용법

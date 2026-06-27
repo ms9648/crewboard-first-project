@@ -1,7 +1,7 @@
 ---
 name: stack-react-native-expo
 description: >
-  React Native + Expo SDK 53 (Managed Workflow, JavaScript) 스택 규약.
+  React Native + Expo SDK 56 (Managed Workflow, JavaScript) 스택 규약.
   이 프로젝트의 개발·빌드·테스트·공공 API 연동 패턴을 정의한다.
   에이전트는 작업 전 project-profile.md 와 함께 이 스킬을 필독한다.
 ---
@@ -10,7 +10,7 @@ description: >
 
 | 항목 | 값 |
 |------|----|
-| SDK | Expo SDK 53 |
+| SDK | Expo SDK 56 |
 | Workflow | Managed (Bare 전환 금지) |
 | 언어 | JavaScript (TypeScript 금지) |
 | 상태관리 | Zustand |
